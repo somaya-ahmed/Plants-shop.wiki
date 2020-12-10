@@ -10,4 +10,4 @@
 
 ### here to check if the user information is correct and confirm his order 
 
-![checkout](https://user-images.githubusercontent.com/71232481/99066208-9beb5200-25b9-11eb-9d01-ad0bb19d7bee.PNG)
+![checkout](https://user-images.githubusercontent.com/71232481/101765913-0cbb5680-3af3-11eb-84d8-e68b647c26a3.PNG)
